@@ -1,0 +1,6 @@
+{
+  "name": "Ultra Plumbing & Roofing",
+  "description": "Premium, high-converting Australian trade service website with real-time visitor conversion funnels, AI leads harvester, and CRM admin dashboards.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
